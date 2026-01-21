@@ -1,0 +1,16 @@
+<template>
+    <div style="height: 250px;">
+        <lightning-datatable
+            key-field="employeeId"
+            data={contacts}
+            columns={contactColumns}
+            onrowaction={handleRowAction}
+            onsort={handleSort}
+            sorted-by={sortedBy}
+            sorted-direction={sotredDirection}
+            default-sort-direction={defaultSortDirection}
+            show-row-number-column
+            hide-checkbox-column>
+        </lightning-datatable>
+    </div>
+</template>
